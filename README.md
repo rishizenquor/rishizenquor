@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hey there, I'm Rishi Ranjan!  
 
-<!--
-**rishizenquor/rishizenquor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Founder & CEO of [Zenquor](https://www.zenquor.com) | 💻 Software Developer | 🛒 Magento & Shopify Expert | ☁️ Cloud & AI Enthusiast  
 
-Here are some ideas to get you started:
+### 🔥 About Me  
+I'm a passionate tech entrepreneur and full-stack developer with deep expertise in **Magento** and **Shopify**. From building robust eCommerce solutions to architecting AI-powered cloud applications, I love solving complex challenges with scalable, high-performance technologies.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 What I Do  
+- 🏗 **Building Zenquor** – A platform redefining digital experiences.  
+- 💻 **Software Development** – Python, Node.js, FastAPI, Express, Docker.  
+- 🛒 **E-commerce Solutions** – Expert in **Magento** & **Shopify**, specializing in custom themes, extensions, API integrations, and performance optimization.  
+- ☁️ **Cloud & AI** – Architecting scalable solutions on AWS, GCP, and leveraging AI for automation.  
+- 🎯 **Tech Strategy** – Combining business acumen with deep tech insights to create game-changing products.  
+
+### 🌍 Let's Connect  
+📧 Email:     [rishi@zenquor.com](mailto:rishi@zenquor.com)  
+🔗 Website:   [www.zenquor.com](https://www.zenquor.com)  
+💼 LinkedIn:  [linkedin.com/in/rishiranjan](https://linkedin.com/in/rishiranjan)  
+🐦 Twitter:   [@RishiRanjan21](https://x.com/RishiRanjan21)  
+
+💡 Always open to collaborations, tech discussions, and new opportunities! 🚀  
